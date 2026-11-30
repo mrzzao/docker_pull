@@ -1,2 +1,2 @@
 amd
-ghcr.io/huggingface/text-embeddings-inference:cuda-1.9
+cloudflare/cloudflared:2026.11.2
