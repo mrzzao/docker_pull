@@ -1,2 +1,2 @@
-arm
-lmsysorg/sglang:inkling-2-mini
+amd
+ghcr.io/huggingface/text-embeddings-inference:cuda-1.9
