@@ -1,2 +1,2 @@
 amd
-cloudflare/cloudflared:2026.11.2
+svenshi/oxidns:v1.7.1
