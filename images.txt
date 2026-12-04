@@ -1,2 +1,4 @@
 amd
-svenshi/oxidns:v1.7.1
+golang:1.26.11-alpine
+alpine:3.23
+
